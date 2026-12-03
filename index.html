@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<!-- Designed & Developed by Kaushik AI Labs — https://www.kaushikailabs.com -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Imaan &amp; Zamin — Pehli Khushi · A Kashmiri Wedding in Srinagar</title>
+  <meta name="description" content="A formal Kashmiri heritage wedding website concept for Imaan Shah &amp; Zamin Sheikh — two neighbouring homes in Srinagar, twelve days of celebration, heirloom tilla and traditional wazwan." />
+  <meta name="author" content="Kaushik AI Labs" />
+  <meta name="theme-color" content="#4a0f1c" />
+  <link rel="author" href="humans.txt" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍁</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-locked">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Shared SVG symbols -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="chinar" viewBox="0 0 100 100">
+        <path d="M50 80 L38 75 L6 62 L22 55 L27 50 L10 24 L30 28 L37 33 L42 16 L50 3 L58 16 L63 33 L70 28 L90 24 L73 50 L78 55 L94 62 L62 75 Z" fill="currentColor"/>
+        <path d="M50 97 V20 M50 62 L18 58 M50 62 L82 58 M50 48 L24 30 M50 48 L76 30" stroke="rgba(0,0,0,.28)" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="fig-groom" viewBox="0 0 30 70">
+        <rect x="9" y="1" width="12" height="7" rx="3" fill="#3b3330"/>
+        <circle cx="15" cy="12" r="6" fill="#d9a77c"/>
+        <path d="M5 22 Q15 16 25 22 L27 56 H3 Z" fill="#f3e6c8" stroke="#c9a24a" stroke-width="1.4"/>
+        <rect x="8" y="56" width="5" height="13" fill="#e9dcc0"/><rect x="17" y="56" width="5" height="13" fill="#e9dcc0"/>
+      </symbol>
+      <symbol id="fig-man" viewBox="0 0 30 70">
+        <circle cx="15" cy="11" r="6" fill="#c99470"/>
+        <path d="M5 21 Q15 15 25 21 L27 56 H3 Z" fill="currentColor"/>
+        <rect x="8" y="56" width="5" height="13" fill="#6b5a4b"/><rect x="17" y="56" width="5" height="13" fill="#6b5a4b"/>
+      </symbol>
+      <symbol id="fig-woman" viewBox="0 0 30 70">
+        <path d="M7 14 Q15 0 23 14 L24 22 H6 Z" fill="currentColor"/>
+        <circle cx="15" cy="14" r="5.5" fill="#d9a77c"/>
+        <path d="M4 22 Q15 14 26 22 L29 66 H1 Z" fill="currentColor"/>
+        <path d="M4 40 H26" stroke="#e8cf8a" stroke-width="2"/>
+      </symbol>
+      <symbol id="fig-bride" viewBox="0 0 30 70">
+        <path d="M5 16 Q15 -2 25 16 L28 68 H2 Z" fill="#a51e2f" opacity=".85"/>
+        <circle cx="15" cy="15" r="5.5" fill="#d9a77c"/>
+        <path d="M4 24 Q15 17 26 24 L29 68 H1 Z" fill="#f7efe1" stroke="#c9a24a" stroke-width="1.4"/>
+        <path d="M3 50 H27 M2 60 H28" stroke="#c9a24a" stroke-width="1.6"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- ===== Intro: carved walnut doors ===== -->
+  <div class="doors" id="doorsIntro" role="dialog" aria-modal="true" aria-labelledby="doorsTitle">
+    <div class="doors__panel doors__panel--l" aria-hidden="true"><span class="doors__lattice"></span><svg class="doors__leaf"><use href="#chinar"/></svg></div>
+    <div class="doors__panel doors__panel--r" aria-hidden="true"><span class="doors__lattice"></span><svg class="doors__leaf"><use href="#chinar"/></svg></div>
+    <div class="doors__centre">
+      <p class="doors__ur" lang="ur" dir="rtl">پہلی خوشی</p>
+      <p class="doors__kicker">Pehli khushi · the first joy</p>
+      <h1 class="doors__title" id="doorsTitle">The Shah &amp; Sheikh Families</h1>
+      <p class="doors__sub">Two homes in Srinagar · one wall between them</p>
+      <button class="btn btn--gold" id="openDoors" type="button">Open the doors</button>
+      <p class="doors__hint">or press Esc</p>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <a class="monogram" href="#top" aria-label="Imaan and Zamin, back to the top"><span>I</span><svg aria-hidden="true"><use href="#chinar"/></svg><span>Z</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#story">Story</a>
+      <a href="#nikah">Nikah</a>
+      <a href="#days">Twelve Days</a>
+      <a href="#wazwan">Wazwan</a>
+      <a href="#srinagar">Srinagar</a>
+      <a href="#invitation">Invitation</a>
+      <a class="nav__cta" href="#rsvp">RSVP</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="top">
+      <img class="hero__bg" src="images/dal-dusk.jpg" alt="" width="1500" height="1000" />
+      <div class="hero__frame">
+        <p class="hero__kicker">Srinagar · Kashmir</p>
+        <h2 class="hero__names"><span>Imaan Shah</span><em>&amp;</em><span>Zamin Sheikh</span></h2>
+        <p class="hero__line">Neighbours for thirty-two years. Married in the two homes on either side of the wall.</p>
+        <ul class="hero__facts">
+          <li>✅ Married · August 2026</li>
+          <li><svg class="ico" aria-hidden="true"><use href="#chinar"/></svg> 11–22 August 2026</li>
+          <li>🏡 The neighbouring family homes</li>
+        </ul>
+        <div class="hero__cta">
+          <a class="btn btn--gold" href="#story">Read their story</a>
+          <a class="btn btn--ghost" href="#invitation">The invitation</a>
+        </div>
+      </div>
+      <p class="hero__credit">Dal Lake at dusk, Srinagar (illustrative)</p>
+    </section>
+
+    <!-- ===== Countdown ===== -->
+    <section class="timer" aria-label="Wedding countdown — finished">
+      <p class="timer__label">Until the celebrations begin · 11 August 2026</p>
+      <div class="countdown" id="countdown">
+        <div><span id="cdDays">000</span><small>days</small></div>
+        <div><span id="cdHours">00</span><small>hours</small></div>
+        <div><span id="cdMins">00</span><small>mins</small></div>
+        <div><span id="cdSecs">00</span><small>secs</small></div>
+      </div>
+      <p class="timer__done" id="cdDone">The countdown is over — Imaan &amp; Zamin are married. <span lang="ur" dir="rtl">مبارک</span> Mubarak!</p>
+    </section>
+
+    <!-- ===== Story ===== -->
+    <section class="section section--paper" id="story">
+      <header class="section__head">
+        <p class="eyebrow">Chapter I</p>
+        <h2>Two Homes, One Wall</h2>
+        <p class="lede">Their families had lived side by side in Srinagar for about thirty-two years — but the two of them had spent most of their lives elsewhere.</p>
+      </header>
+
+      <ol class="chapters">
+        <li class="chapter">
+          <span class="medallion">1</span>
+          <h3>Next door, a world apart</h3>
+          <p>Imaan was born in the UK and grew up between there and Delhi, visiting Kashmir in the summer holidays. Zamin spent almost all his adult life in America.</p>
+        </li>
+        <li class="chapter">
+          <span class="medallion">2</span>
+          <h3>A word from her brother</h3>
+          <p>A local rishta intermediary mentioned Zamin to her father. After a short visit, during which Zamin spent about ten minutes talking to her brother Ameer, Imaan's parents told her about him. She was hesitant — until Ameer said the two were <em>remarkably similar</em>.</p>
+        </li>
+        <li class="chapter">
+          <span class="medallion">3</span>
+          <h3>The Lalit, a Friday morning in September</h3>
+          <p>Both mothers and Ameer came along. The mothers did most of the talking; Ameer smirked. She noticed a few drops of sweat on his forehead; he thought she seemed moody. <q>My defence is that I'm simply not a morning person.</q></p>
+        </li>
+        <li class="chapter">
+          <span class="medallion">4</span>
+          <h3>“For the first time, it was simply the two of us”</h3>
+          <p>They swapped numbers to talk without the formality. Within a few weeks she knew she wanted to marry him. Once the families agreed, they spent that winter in Dubai — <q>That was when it began to feel real.</q></p>
+        </li>
+      </ol>
+
+      <div class="story-games">
+        <article class="card game" aria-labelledby="askTitle">
+          <h3 id="askTitle">“What about you?”</h3>
+          <p class="small">When the mothers left them alone, her mind went blank. She answered his questions — and ended almost every reply the same way. Ask her something:</p>
+          <button class="btn btn--maroon" id="askBtn" type="button">Ask a question</button>
+          <p class="game__q" id="askQ" aria-live="polite"></p>
+          <p class="game__a" id="askReply" aria-live="polite"></p>
+          <p class="tiny">Playful re-enactment — the questions are illustrative.</p>
+        </article>
+
+        <article class="card game" aria-labelledby="teaseTitle">
+          <h3 id="teaseTitle">The proposal that never was</h3>
+          <p class="small">Zamin never formally proposed — something Imaan still teases him about. Whenever she does, he gets down on one knee and asks her to marry him.</p>
+          <button class="btn btn--maroon" id="teaseBtn" type="button">Tease him about it</button>
+          <div class="ring" id="ring" aria-hidden="true">💍</div>
+          <p class="game__a" id="teaseReply" aria-live="polite"></p>
+        </article>
+
+        <figure class="card quote-card">
+          <blockquote>“Whatever the situation, I know he'll be there, and somehow, knowing that makes everything feel a little more manageable.”</blockquote>
+          <figcaption>Imaan — who calls herself the anxious one, and Zamin the calm one</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Nikah ===== -->
+    <section class="section section--maroon" id="nikah">
+      <header class="section__head">
+        <p class="eyebrow">Chapter II</p>
+        <h2>The Five-Minute Walk</h2>
+        <p class="lede">The nikah was planned as a small ceremony at Imaan's home, the couple not seated together — and by family tradition the groom wouldn't visit before the baraat. But she wanted to see him when she said it.</p>
+      </header>
+
+      <div class="walk card card--dark">
+        <svg class="walk__svg" id="walkSvg" viewBox="0 0 900 400" role="img" aria-labelledby="walkCap">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d9a8"/><stop offset="1" stop-color="#f9ecd6"/></linearGradient>
+            <pattern id="brick" width="24" height="12" patternUnits="userSpaceOnUse"><rect width="24" height="12" fill="#a4553a"/><path d="M0 12H24M0 6H24M12 0V6M0 6V12M24 6V12" stroke="#8a4430" stroke-width="1"/></pattern>
+            <pattern id="lattice" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#4a2e1c"/><path d="M0 5L5 0L10 5L5 10Z" fill="none" stroke="#e8cf8a" stroke-width="1"/></pattern>
+          </defs>
+          <rect width="900" height="400" fill="url(#sky)"/>
+          <path d="M0 210 L90 140 L170 175 L260 110 L360 165 L450 120 L560 170 L650 105 L760 160 L900 120 V300 H0 Z" fill="#c9b49a" opacity=".55"/>
+          <!-- chinar tree -->
+          <rect x="440" y="170" width="18" height="110" fill="#5b3a22"/>
+          <g fill="#d4641f"><circle cx="420" cy="160" r="40"/><circle cx="480" cy="150" r="44"/><circle cx="450" cy="115" r="40"/></g>
+          <g fill="#b8391b" opacity=".8"><circle cx="400" cy="175" r="22"/><circle cx="500" cy="180" r="24"/></g>
+          <!-- her house -->
+          <g>
+            <path d="M50 150 L195 85 L340 150 Z" fill="#2f6b4f"/>
+            <rect x="70" y="150" width="250" height="180" fill="url(#brick)"/>
+            <rect x="70" y="198" width="250" height="8" fill="#5b3a22"/><rect x="70" y="262" width="250" height="8" fill="#5b3a22"/>
+            <rect x="95" y="160" width="50" height="34" fill="url(#lattice)" stroke="#5b3a22" stroke-width="3"/>
+            <rect x="245" y="160" width="50" height="34" fill="url(#lattice)" stroke="#5b3a22" stroke-width="3"/>
+            <rect x="95" y="214" width="50" height="40" fill="url(#lattice)" stroke="#5b3a22" stroke-width="3"/>
+            <rect x="245" y="214" width="50" height="40" fill="url(#lattice)" stroke="#5b3a22" stroke-width="3"/>
+            <rect x="172" y="268" width="46" height="62" rx="4" fill="#4a2e1c" stroke="#c9a24a" stroke-width="2"/>
+            <rect x="128" y="120" width="134" height="24" rx="3" fill="#f7efe1" stroke="#c9a24a"/>
+            <text x="195" y="138" text-anchor="middle" class="svg-label">The Shah home</text>
+          </g>
+          <!-- the wall -->
+          <rect x="320" y="270" width="260" height="60" fill="url(#brick)"/>
+          <rect x="316" y="262" width="268" height="10" fill="#7a6a5a"/>
+          <text x="450" y="304" text-anchor="middle" class="svg-label svg-label--light">one wall · ~32 years</text>
+          <!-- his house -->
+          <g>
+            <path d="M560 150 L705 85 L850 150 Z" fill="#7b2d26"/>
+            <rect x="580" y="150" width="250" height="180" fill="url(#brick)"/>
+            <rect x="580" y="198" width="250" height="8" fill="#5b3a22"/><rect x="580" y="262" width="250" height="8" fill="#5b3a22"/>
+            <rect x="605" y="160" width="50" height="34" fill="url(#lattice)" stroke="#5b3a22" stroke-width="3"/>
+            <rect x="755" y="160" width="50" height="34" fill="url(#lattice)" stroke="#5b3a22" stroke-width="3"/>
+            <rect x="605" y="214" width="50" height="40" fill="url(#lattice)" stroke="#5b3a22" stroke-width="3"/>
+            <rect x="755" y="214" width="50" height="40" fill="url(#lattice)" stroke="#5b3a22" stroke-width="3"/>
+            <rect x="682" y="268" width="46" height="62" rx="4" fill="#4a2e1c" stroke="#c9a24a" stroke-width="2"/>
+            <rect x="630" y="120" width="150" height="24" rx="3" fill="#f7efe1" stroke="#c9a24a"/>
+            <text x="705" y="138" text-anchor="middle" class="svg-label">The Sheikh home</text>
+          </g>
+          <!-- street -->
+          <rect x="0" y="330" width="900" height="70" fill="#d8c6a6"/>
+          <path d="M0 365 H900" stroke="#c4b08d" stroke-width="2" stroke-dasharray="14 10"/>
+          <!-- people -->
+          <g id="gPardah" class="walk__fade"><rect x="166" y="300" width="30" height="80" fill="#f7efe1" opacity=".85" stroke="#c9a24a"/><path d="M170 310 H192 M170 330 H192 M170 350 H192" stroke="#c9a24a"/></g>
+          <g id="gBride" class="walk__fade"><use href="#fig-bride" x="128" y="316" width="30" height="70"/></g>
+          <g id="gWomen" class="walk__mover">
+            <use href="#fig-woman" x="790" y="318" width="28" height="66" color="#2f6b4f"/>
+            <use href="#fig-woman" x="822" y="318" width="28" height="66" color="#a51e2f"/>
+            <use href="#fig-woman" x="854" y="318" width="28" height="66" color="#c9a24a"/>
+            <g class="notes" id="gNotes"><text x="800" y="305">♪</text><text x="835" y="296">♫</text><text x="866" y="308">♪</text></g>
+          </g>
+          <g id="gMen" class="walk__mover">
+            <use href="#fig-man" x="728" y="316" width="30" height="70" color="#8c8a85"/>
+            <use href="#fig-man" x="756" y="316" width="30" height="70" color="#5d6b77"/>
+          </g>
+          <g id="gGroom" class="walk__mover"><use href="#fig-groom" x="696" y="314" width="30" height="72"/></g>
+          <g id="gQubool" class="walk__fade"><rect x="40" y="18" width="300" height="56" rx="10" fill="#4a0f1c"/><text x="190" y="58" text-anchor="middle" class="svg-ur" lang="ur">قبول ہے</text></g>
+        </svg>
+        <div class="walk__ui">
+          <p class="walk__step" id="walkStep">1 / 7</p>
+          <p class="walk__text" id="walkCap" aria-live="polite">Two homes, one wall between them — neighbours in Srinagar for about thirty-two years.</p>
+          <div class="walk__btns">
+            <button class="btn btn--gold" id="walkNext" type="button">Next ▸</button>
+            <button class="btn btn--ghost" id="walkReset" type="button">↺ Start again</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="nikah-grid">
+        <article class="card card--dark">
+          <h3>Aab Sherun</h3>
+          <p>On the morning of the nikah, Imaan took part in the Kashmiri ceremonial bath before the wedding — a ritual of blessing and purification she had always wanted to experience.</p>
+          <blockquote>“For me, it felt almost like a moment alone with God, with nothing but my duas for the life that lay ahead.”</blockquote>
+        </article>
+        <article class="card card--dark veil">
+          <h3>Take two</h3>
+          <p>The couple had planned for Zamin to lift her veil and kiss her hands. He was so nervous during the nikah that he forgot.</p>
+          <button class="btn btn--gold" id="veilBtn" type="button">Lift the veil</button>
+          <p class="game__a game__a--light" id="veilReply" aria-live="polite"></p>
+        </article>
+        <article class="card card--dark">
+          <h3>Light, not decoration</h3>
+          <p>In the back hall, sunlight fell through the glass ceiling onto Kashmiri woodwork and white and green flowers. Imaan wanted the light to be the main feature. Afterwards: kehwa, wazwan and Kashmiri moonlight dessert.</p>
+        </article>
+      </div>
+
+      <div class="woodwork">
+        <figure class="photo"><img src="images/pinjrakari.jpg" alt="Pinjrakari lattice windows and papier-mâché panels on a wall in Srinagar" width="1500" height="1088" loading="lazy" /><figcaption>Pinjrakari lattice &amp; papier-mâché, Srinagar</figcaption></figure>
+        <figure class="photo"><img src="images/chinar-woodwork.jpg" alt="A carved wooden chinar leaf, a pattern used in Kashmiri woodwork" width="1243" height="1500" loading="lazy" /><figcaption>The chinar leaf in Kashmiri woodwork</figcaption></figure>
+        <figure class="photo"><img src="images/walnut-carving.jpg" alt="An intricate walnut wood carving of a floral medallion" width="775" height="548" loading="lazy" /><figcaption>Walnut carving (illustrative)</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== Heirlooms ===== -->
+    <section class="section section--paper" id="heirlooms">
+      <header class="section__head">
+        <p class="eyebrow">Chapter III</p>
+        <h2>Begun in Heirlooms</h2>
+        <p class="lede">For all the new clothes chosen for the wedding, Imaan began the celebrations in her grandmother's tilla and her mother's dupatta — and Zamin in his father's cap.</p>
+      </header>
+
+      <div class="heirloom-grid">
+        <article class="card tilla-card">
+          <svg class="tilla" id="tilla" viewBox="0 0 240 200" role="img" aria-label="A tilla embroidery motif stitched in gold thread">
+            <rect width="240" height="200" rx="12" fill="#2f6b4f"/>
+            <g fill="none" stroke="#e8cf8a" stroke-width="2.4" stroke-linecap="round">
+              <rect class="st" x="10" y="10" width="220" height="180" rx="8" pathLength="1"/>
+              <path class="st" pathLength="1" d="M120 36 C168 36 186 96 158 134 C134 166 92 164 82 136 C72 108 100 94 116 108 C128 120 114 136 102 128"/>
+              <path class="st" pathLength="1" d="M22 182 C56 154 58 116 92 104"/>
+              <path class="st" pathLength="1" d="M218 182 C186 152 200 112 174 92"/>
+              <path class="st" pathLength="1" d="M40 60 C50 46 66 46 70 60 C74 74 56 82 46 74"/>
+              <path class="st" pathLength="1" d="M200 60 C190 46 174 46 170 60 C166 74 184 82 194 74"/>
+              <circle class="st" pathLength="1" cx="58" cy="148" r="9"/>
+              <circle class="st" pathLength="1" cx="186" cy="150" r="9"/>
+              <circle class="st" pathLength="1" cx="120" cy="20" r="5"/>
+              <path class="st" pathLength="1" d="M132 70 C140 80 140 96 128 104"/>
+            </g>
+          </svg>
+          <button class="btn btn--maroon" id="stitchBtn" type="button">Stitch the tilla</button>
+          <h3>Nani's tilla</h3>
+          <p>Her green pheran incorporated tilla embroidery — gold or silver thread — from her maternal grandmother's wedding trousseau.</p>
+        </article>
+        <article class="card">
+          <figure class="photo photo--flat"><img src="images/tilla-pheran-1924.jpg" alt="Archival photograph of a Kashmiri woman in a tilla-embroidered pheran and traditional jewellery, 1924" width="735" height="839" loading="lazy" /><figcaption>A tilla pheran, photographed in 1924 (illustrative)</figcaption></figure>
+          <h3>Mother's dupatta</h3>
+          <p>Over the pheran, the green brocade dupatta her mother had worn for her own Aab Sherun.</p>
+        </article>
+        <article class="card">
+          <figure class="photo photo--flat"><img src="images/chikankari.jpg" alt="White Lucknawi chikan embroidery in a hoop" width="1500" height="1125" loading="lazy" /><figcaption>Lucknawi chikankari (illustrative)</figcaption></figure>
+          <h3>Nani's choice</h3>
+          <p>Her nani chose an off-white anarkali in Lucknawi chikankari, embroidered with pearls.</p>
+        </article>
+        <article class="card karakuli">
+          <svg viewBox="0 0 200 130" class="karakuli__svg" aria-hidden="true">
+            <ellipse cx="100" cy="112" rx="84" ry="12" fill="#e8dcc6"/>
+            <path d="M26 104 C24 60 40 30 100 30 C160 30 176 60 174 104 Z" fill="#3b3330"/>
+            <g fill="#56504b">
+              <circle cx="50" cy="60" r="7"/><circle cx="72" cy="48" r="7"/><circle cx="96" cy="44" r="7"/><circle cx="122" cy="46" r="7"/><circle cx="146" cy="56" r="7"/>
+              <circle cx="42" cy="84" r="7"/><circle cx="66" cy="74" r="7"/><circle cx="92" cy="70" r="7"/><circle cx="118" cy="70" r="7"/><circle cx="142" cy="76" r="7"/><circle cx="160" cy="88" r="7"/>
+            </g>
+            <path d="M26 104 H174" stroke="#c9a24a" stroke-width="4"/>
+          </svg>
+          <h3>Father's karakuli</h3>
+          <p>Zamin wore a cream kurta with gold dabka at the neckline, and his father's karakuli — a traditional Kashmiri cap passed down through generations of grooms in his family.</p>
+        </article>
+      </div>
+
+      <div class="wanwun card">
+        <div class="wanwun__drum">
+          <button class="drum" id="drum" type="button" aria-label="Play the tumbaknari drum">
+            <svg viewBox="0 0 200 210" aria-hidden="true">
+              <path d="M45 40 C45 95 82 112 86 130 C88 150 74 172 70 190 L130 190 C126 172 112 150 114 130 C118 112 155 95 155 40 Z" fill="#b5532c"/>
+              <path d="M52 70 H148 M70 100 H130" stroke="#e8cf8a" stroke-width="4"/>
+              <path d="M60 84 Q100 98 140 84" stroke="#2f6b4f" stroke-width="5" fill="none"/>
+              <path d="M78 178 H122" stroke="#e8cf8a" stroke-width="4"/>
+              <ellipse cx="100" cy="40" rx="55" ry="14" fill="#ead9b8" stroke="#7a3a1e" stroke-width="3"/>
+            </svg>
+            <span class="drum__ring"></span>
+          </button>
+          <p class="tiny">Tap the tumbaknari (sound on)</p>
+        </div>
+        <div class="wanwun__text">
+          <p class="eyebrow">An heirloom you can hear</p>
+          <h3>Wanwun</h3>
+          <p>After the nikah, the women watching through the glass doors began singing wanwun — the traditional Kashmiri wedding songs — to the rhythm of the tumbaknari, a clay drum. A welcome generations of grooms had heard, now sung to the man whose house Imaan could see from her own.</p>
+          <div class="beat" aria-hidden="true"><span id="beatBar"></span></div>
+          <blockquote class="wanwun__line" id="wanwunLine">“Peace be upon you, our groom. Your coming to this home has illuminated the world.”</blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Twelve days ===== -->
+    <section class="section section--walnut" id="days">
+      <header class="section__head">
+        <p class="eyebrow">Chapter IV</p>
+        <h2>Twelve Days, Two Households</h2>
+        <p class="lede">Kashmiri weddings are traditionally hosted separately by each family — and here both could celebrate without going far. Both are firstborns, making this their parents' <em>pehli khushi</em>. Between them, Imaan jokes, they had attended about a thousand Kashmiri weddings: there were invitations to return.</p>
+      </header>
+      <div class="cal">
+        <div class="cal__days" id="calDays" role="tablist" aria-label="Celebration days, 11 to 22 August 2026"></div>
+        <div class="cal__undated" id="calUndated" aria-label="Events whose dates were not reported"></div>
+        <article class="cal__panel card" id="calPanel" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <!-- ===== Wazwan ===== -->
+    <section class="section section--paper" id="wazwan">
+      <header class="section__head">
+        <p class="eyebrow">Chapter V</p>
+        <h2>The Wazwan</h2>
+        <p class="lede">Kashmir's traditional multi-course feast was served after the nikah, and again at the dholki by Sanjeev Caterers — alongside a continental buffet, halwas, ice creams, kulfi and cakes.</p>
+      </header>
+      <div class="trami">
+        <div class="trami__board card">
+          <p class="small">A wazwan is traditionally served to four guests sharing one copper <em>trami</em>, course after course. Serve it:</p>
+          <ol class="courses" id="courses">
+            <li class="course" data-img="images/tabak-maaz.jpg"><strong>Tabak maaz</strong><span>Lamb ribs simmered, then fried crisp</span></li>
+            <li class="course"><strong>Rista</strong><span>Pounded-meat balls in a saffron-red gravy</span></li>
+            <li class="course" data-img="images/rogan-josh.jpg"><strong>Rogan josh</strong><span>Mutton in a deep red Kashmiri chilli gravy</span></li>
+            <li class="course"><strong>Aab gosht</strong><span>Mutton slow-cooked in milk</span></li>
+            <li class="course"><strong>Daniwal korma</strong><span>Mutton with fresh coriander</span></li>
+            <li class="course"><strong>Marchwangan korma</strong><span>Fiery red-chilli korma</span></li>
+            <li class="course" data-img="images/gushtaba.jpg"><strong>Gushtaba</strong><span>Velvety meatballs in yoghurt — traditionally the last</span></li>
+            <li class="course" data-img="images/samovar.jpg"><strong>Kehwa</strong><span>Saffron green tea from the samovar</span></li>
+          </ol>
+          <div class="trami__btns">
+            <button class="btn btn--maroon" id="serveBtn" type="button">Serve the next course</button>
+            <button class="btn btn--line" id="trayReset" type="button">↺ Clear the trami</button>
+            <span class="trami__count" id="courseCount">0 / 8</span>
+          </div>
+          <p class="tiny">The feature doesn't list the menu: these are traditional wazwan courses, and the order varies by family.</p>
+        </div>
+        <figure class="trami__photo photo">
+          <img id="courseImg" src="images/wazwan-majma.jpg" alt="A wazwan trami — a shared platter of rice topped with several meat dishes" width="800" height="536" loading="lazy" />
+          <figcaption id="courseCap">A shared wazwan trami (illustrative)</figcaption>
+        </figure>
+      </div>
+      <div class="feast-strip">
+        <figure class="photo"><img src="images/wazwan-feast.jpg" alt="A Kashmiri wazwan feast with rice, kebabs and several curries" width="1249" height="1500" loading="lazy" /><figcaption>A Kashmiri wazwan feast (illustrative)</figcaption></figure>
+        <figure class="photo"><img src="images/tabak-maaz.jpg" alt="Tabak maaz, fried lamb ribs" width="800" height="600" loading="lazy" /><figcaption>Tabak maaz</figcaption></figure>
+        <figure class="photo"><img src="images/gushtaba.jpg" alt="Gushtaba meatballs in yoghurt gravy" width="1500" height="1125" loading="lazy" /><figcaption>Gushtaba</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== Srinagar ===== -->
+    <section class="section section--maroon" id="srinagar">
+      <header class="section__head">
+        <p class="eyebrow">Chapter VI</p>
+        <h2>Srinagar, Six Months a Year</h2>
+        <p class="lede">Imaan owns a coffee shop in Srinagar called Shot. Zamin runs a real estate business and works on hospitality projects. Both spend most of the year here — and part of the winter somewhere warmer.</p>
+      </header>
+      <div class="season card card--dark">
+        <div class="season__toggle" role="group" aria-label="Choose a season">
+          <button type="button" data-season="summer" aria-pressed="true">☀ Summer · Srinagar</button>
+          <button type="button" data-season="winter" aria-pressed="false">❄ Winter · Dubai</button>
+        </div>
+        <div class="season__panel" id="seasonPanel"></div>
+      </div>
+      <div class="gallery">
+        <figure class="photo"><img src="images/shikara.jpg" alt="An empty shikara boat moored among lotus leaves on Dal Lake" width="1500" height="1014" loading="lazy" /><figcaption>A shikara on Dal Lake</figcaption></figure>
+        <figure class="photo"><img src="images/char-chinar.jpg" alt="Char Chinar island with its chinar trees reflected on Dal Lake" width="1500" height="1125" loading="lazy" /><figcaption>Char Chinar, Dal Lake</figcaption></figure>
+        <figure class="photo"><img src="images/nishat-bagh.jpg" alt="Sunset over the terraces and water channel of Nishat Bagh" width="1500" height="1142" loading="lazy" /><figcaption>Nishat Bagh at sunset</figcaption></figure>
+        <figure class="photo"><img src="images/zabarwan.jpg" alt="The Zabarwan range under a wide sky" width="1500" height="1127" loading="lazy" /><figcaption>The Zabarwan range</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ===== Invitation ===== -->
+    <section class="section section--paper" id="invitation">
+      <header class="section__head">
+        <p class="eyebrow">Chapter VII</p>
+        <h2>The Invitation</h2>
+        <p class="lede">An invitation in the spirit of the wedding — walnut, tilla gold and the chinar leaf.</p>
+      </header>
+      <div class="invite-wrap">
+        <div class="envelope" id="envelope">
+          <button class="seal" id="sealBtn" type="button" aria-expanded="false" aria-controls="inviteCard">
+            <svg aria-hidden="true"><use href="#chinar"/></svg>
+            <span>Break the seal</span>
+          </button>
+          <article class="invite" id="inviteCard">
+            <p class="invite__ur" lang="ur" dir="rtl">پہلی خوشی</p>
+            <p class="invite__small">With the blessings of the Shah and Sheikh families</p>
+            <h3 class="invite__names">Imaan Shah <span>&amp;</span> Zamin Sheikh</h3>
+            <p class="invite__small">request the pleasure of your company at the celebrations of their firstborns</p>
+            <svg class="invite__leaf" aria-hidden="true"><use href="#chinar"/></svg>
+            <ul class="invite__events">
+              <li><strong>Dholki</strong><span>14 August · the bride's home</span></li>
+              <li><strong>Nikah</strong><span>The bride's home · followed by kehwa &amp; wazwan</span></li>
+              <li><strong>Qawwali evening</strong><span>Taj Hotel, Srinagar</span></li>
+              <li><strong>Baraat &amp; Rukhsati</strong><span>Lunch at the bride's home · rukhsati at evening</span></li>
+              <li><strong>Phirsaal</strong><span>22 August · hosted by the bride's family</span></li>
+            </ul>
+            <p class="invite__date">Srinagar · 11–22 August 2026</p>
+          </article>
+        </div>
+        <aside class="invite-aside">
+          <figure class="photo"><img src="images/woodcarving-papier.jpg" alt="A Srinagar craft shop full of carved walnut boxes and painted papier-mâché" width="1125" height="1500" loading="lazy" /><figcaption>Walnut wood &amp; papier-mâché — the palette of the card (illustrative)</figcaption></figure>
+          <p class="tiny">Illustrative card: the feature doesn't reproduce an official invitation. Event order follows the article; exact dates are given only where they were reported.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== RSVP ===== -->
+    <section class="section section--walnut" id="rsvp">
+      <header class="section__head">
+        <p class="eyebrow">Kindly reply</p>
+        <h2>RSVP</h2>
+      </header>
+      <p class="closed-note"><svg class="ico" aria-hidden="true"><use href="#chinar"/></svg> RSVPs are closed — the celebrations ended with the phirsaal on 22 August. The form is kept live so you can try it.</p>
+      <form class="rsvp card" id="rsvpForm" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" aria-describedby="nameError" />
+          <p class="error" id="nameError"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailError" />
+          <p class="error" id="emailError"></p>
+        </div>
+        <fieldset class="field">
+          <legend>I'll join for</legend>
+          <label class="check"><input type="checkbox" name="events" value="Dholki" checked /> Dholki</label>
+          <label class="check"><input type="checkbox" name="events" value="Nikah" checked /> Nikah</label>
+          <label class="check"><input type="checkbox" name="events" value="Qawwali evening" /> Qawwali evening</label>
+          <label class="check"><input type="checkbox" name="events" value="Baraat" /> Baraat &amp; rukhsati</label>
+          <label class="check"><input type="checkbox" name="events" value="Phirsaal" /> Phirsaal</label>
+        </fieldset>
+        <div class="field">
+          <label for="dua">A dua or wish for the couple <span class="opt">(optional)</span></label>
+          <textarea id="dua" name="dua" rows="3"></textarea>
+        </div>
+        <button class="btn btn--gold" type="submit">Send my reply</button>
+      </form>
+      <div class="thanks card" id="rsvpThanks" hidden tabindex="-1">
+        <svg class="thanks__leaf" aria-hidden="true"><use href="#chinar"/></svg>
+        <p class="thanks__ur" lang="ur" dir="rtl">شکریہ</p>
+        <h3 id="thanksTitle">Shukriya</h3>
+        <p id="thanksMsg"></p>
+        <button class="btn btn--line" id="rsvpAgain" type="button">Change my reply</button>
+      </div>
+    </section>
+
+    <!-- ===== Credits ===== -->
+    <section class="section section--paper section--credits">
+      <details class="credits">
+        <summary>Photo credits &amp; sources</summary>
+        <p>Photographs are from Wikimedia Commons, used under the licences listed and resized for the web. They show places, crafts and dishes mentioned in the story and are illustrative — no photograph of the couple, their homes or their events is reproduced. Illustrations are original. The wedding photography in the original feature (© EshantRaju Photography) can be seen in <a href="https://www.vogue.in/gallery/this-wedding-in-srinagar-celebrated-kashmiri-heritage-from-heirloom-tilla-to-traditional-wazwan" target="_blank" rel="noopener">the Vogue India gallery</a>.</p>
+        <ul>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Dal_Lake,_Srinagar_at_Dusk.jpg" target="_blank" rel="noopener">Dal Lake, Srinagar at Dusk</a> — Slyronit, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Empty_shikara_on_Dal_Lake,_Srinagar,_India_2013-08-23_(flickr_9967093983).jpg" target="_blank" rel="noopener">Empty shikara on Dal Lake, Srinagar, India 2013-08-23 (flickr 9967093983)</a> — Fulvio Spada from Torino, Italy, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:India_-_Srinagar_-_019_-_Char_Chinar_Island_on_Dal_Lake.jpg" target="_blank" rel="noopener">India - Srinagar - 019 - Char Chinar Island on Dal Lake</a> — McKay Savage, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Chinar_leaf_used_as_a_pattern_for_creating_various_wood_works_in_kashmir.jpg" target="_blank" rel="noopener">Chinar leaf used as a pattern for creating various wood works in kashmir</a> — Faisal Ahmad Wani, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Kashmiri_Woodcarving_And_Paper_mach%C3%A9.jpg" target="_blank" rel="noopener">Kashmiri Woodcarving And Paper mach&#233;</a> — Sheen2024, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:A_wall_adorned_with_traditional_Pinjrakari_style_windows_and_papier-m%C3%A2ch%C3%A9_at_the_Shrine_of_Sheikh_Hamza_Makhdoomi_(R.A),_Makhdoom_Sahib_Srinagar.jpg" target="_blank" rel="noopener">A wall adorned with traditional Pinjrakari style windows and papier-m&#226;ch&#233; at the Shrine of Sheikh Hamza Makhdoomi (R.A), Makhdoom Sahib Srinagar</a> — ThePoeticFrame, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Kashmiri_woman_wearing_a_Tilla_pheran_and_traditional_Kashmiri_jewelry_(1924).jpg" target="_blank" rel="noopener">Kashmiri woman wearing a Tilla pheran and traditional Kashmiri jewelry (1924)</a> — Fred Bremner, Public domain</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Samovar_,_Kashmiri_style_Kashmiri_kettle_01.jpg" target="_blank" rel="noopener">Samovar , Kashmiri style Kashmiri kettle 01</a> — Harvinder Chandigarh, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Kashmiri_Wazwan_Feast_2026.jpg" target="_blank" rel="noopener">Kashmiri Wazwan Feast 2026</a> — Sannidhishetty, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Wazwan_majma.jpg" target="_blank" rel="noopener">Wazwan majma</a> — Oniongas, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Gushtaba.JPG" target="_blank" rel="noopener">Gushtaba</a> — Miansari66, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Rogan_Josh_Kashmiri.jpg" target="_blank" rel="noopener">Rogan Josh Kashmiri</a> — Spice Eats, <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener">CC BY 3.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:TabakMaaz_wazwan.jpg" target="_blank" rel="noopener">TabakMaaz wazwan</a> — Oniongas, Public domain</li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Chikan_embroidery,_Lucknow.jpg" target="_blank" rel="noopener">Chikan embroidery, Lucknow</a> — Joey Berzowska, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Marigold_garlands.jpg" target="_blank" rel="noopener">Marigold garlands</a> — পাপৰি বৰা, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:India_-_Srinagar_-_032_-_sunset_at_Nishat_Bagh_Mughal_Gardens_HDR.jpg" target="_blank" rel="noopener">India - Srinagar - 032 - sunset at Nishat Bagh Mughal Gardens HDR</a> — McKay Savage, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Zabarwan_Range_from_Ganderbal.jpg" target="_blank" rel="noopener">Zabarwan Range from Ganderbal</a> — BiyingTram, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Walnut_wood_carving.jpg" target="_blank" rel="noopener">Walnut wood carving</a> — Ehsan Quddusi, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a></li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="site-footer__top">
+      <p class="site-footer__names">Imaan <span>&amp;</span> Zamin</p>
+      <p>Pehli khushi · Srinagar · 11–22 August 2026</p>
+    </div>
+    <p class="site-footer__disclaimer">
+      Design concept inspired by the wedding of Imaan Shah &amp; Zamin Sheikh as featured in
+      <a href="https://www.vogue.in/gallery/this-wedding-in-srinagar-celebrated-kashmiri-heritage-from-heirloom-tilla-to-traditional-wazwan" target="_blank" rel="noopener">Vogue India (30 September 2026)</a>.
+      Not affiliated with or endorsed by the couple. Invitation wording, games and illustrations are illustrative.
+    </p>
+    <div class="site-footer__bottom">
+      <p>© 2026 Wedding website demo.</p>
+      <a href="https://www.kaushikailabs.com/?utm_source=imaan-and-zamin-kashmir-demo&utm_medium=footer-credit&utm_campaign=client-sites"
+         target="_blank" rel="noopener"
+         aria-label="Designed and developed by Kaushik AI Labs (opens in a new tab)"
+         style="display:inline-flex;align-items:center;gap:8px;font-size:12.5px;line-height:1;color:rgba(255,255,255,.6);text-decoration:none;white-space:nowrap">
+        <span>Designed &amp; Developed by</span>
+        <svg viewBox="0 0 40 40" width="18" height="18" fill="none" aria-hidden="true" style="flex-shrink:0">
+          <path d="M13 3h14c5.5 0 10 4.5 10 10v10c0 5.5-4.5 10-10 10H17l-8.5 5.5V33.2C5.4 31.5 3 27.7 3 23V13C3 7.5 7.5 3 13 3Z" fill="#f7c948"/>
+          <path d="M13.5 10.5v19M14.5 21.5l9.5-9.5M16.5 20.5 26.5 29.5" stroke="#150f33" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="27.5" cy="10.5" r="3.4" fill="#8b5cf6" stroke="#f7c948" stroke-width="1.6"/>
+        </svg>
+        <span style="color:#fff;font-weight:600">Kaushik AI Labs</span>
+      </a>
+    </div>
+  </footer>
+
+  <canvas class="leaves" id="leaves" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
